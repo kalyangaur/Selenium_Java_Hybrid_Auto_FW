@@ -101,7 +101,7 @@ services:
       SELENIUM_REMOTE_URL: http://selenium-hub:4444
       BROWSER: ${BROWSER:-chrome}
       HEADLESS: ${HEADLESS:-true}
-      TESTNG_SUITE: ${TESTNG_SUITE:-SeleniumGrid_Docker.xml}
+      TESTNG_SUITE: ${TESTNG_SUITE:-SeleniumGrid_Docker.xml} 
     depends_on:
       selenium-hub:
         condition: service_healthy

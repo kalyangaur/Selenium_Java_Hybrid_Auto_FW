@@ -504,3 +504,25 @@ Session ID: 8c3a7f48aaf66cca0289ed51de28e77e
 2026-11-26 11:01:57 [main] INFO  Log - Test execution TC002_Login started
 2026-11-26 11:02:00 [main] INFO  Log - Login process started
 2026-11-26 11:02:04 [main] INFO  Log - Login Successfull
+2026-11-26 16:38:44 [main] INFO  Log - Test execution TC002_Login started
+2026-11-26 16:38:47 [main] INFO  Log - Login process started
+2026-11-26 16:38:51 [main] INFO  Log - Login Successfull
+2026-11-26 16:38:58 [main] INFO  Log - Test execution TC002_Login started
+2026-11-26 16:39:02 [main] INFO  Log - Login process started
+2026-11-26 16:39:05 [main] INFO  Log - Login Successfull
+2026-12-09 13:15:18 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-09 13:15:18 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-09 13:15:18 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-09 13:15:18 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-09 13:15:18 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-09 13:15:18 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-09 13:15:18 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-09 13:15:18 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-09 15:34:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-09 15:34:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-09 15:34:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-09 15:34:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-09 15:34:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-09 15:34:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-09 15:34:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-09 15:34:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running

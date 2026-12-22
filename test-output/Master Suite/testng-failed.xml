@@ -9,18 +9,34 @@
     <parameter name="browser" value="chrome"/>
     <groups>
       <run>
-        <include name="DataDriven"/>
+        <include name="Master"/>
       </run>
     </groups>
     <classes>
       <class name="testCases.TC003_LoginDDT">
         <methods>
-          <include name="setup"/>
-          <include name="verify_loginDDT" invocation-numbers="2"/>
-          <include name="tearDown"/>
+          <include name="verify_loginDDT"/>
           <include name="cleanAllureResults"/>
+          <include name="setup"/>
+          <include name="tearDown"/>
         </methods>
       </class> <!-- testCases.TC003_LoginDDT -->
+      <class name="testCases.TC001_AccountSignupTest">
+        <methods>
+          <include name="cleanAllureResults"/>
+          <include name="verify_AccountSignup"/>
+          <include name="setup"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- testCases.TC001_AccountSignupTest -->
+      <class name="testCases.TC002_Login">
+        <methods>
+          <include name="cleanAllureResults"/>
+          <include name="setup"/>
+          <include name="verify_login"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- testCases.TC002_Login -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Master Suite] -->

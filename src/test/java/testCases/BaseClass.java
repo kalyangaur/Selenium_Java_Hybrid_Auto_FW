@@ -93,6 +93,7 @@ public class BaseClass
 
         driver.manage().deleteAllCookies();
         driver.manage().timeouts().implicitlyWait(Duration.ZERO);
+        
         driver.get(requireProperty("appURL"));
 
         if (!headless)
@@ -254,7 +255,7 @@ public class BaseClass
         {
             throw new IllegalStateException("Missing required property '" + key + "' in config.properties");
         }
-        return value.trim();
+        return value.trim().toString() ;
     }
 
     /** -Dheadless=true on the Maven command line wins over config.properties; default is false. */

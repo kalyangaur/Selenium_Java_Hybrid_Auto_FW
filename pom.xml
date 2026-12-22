@@ -18,7 +18,8 @@
         <testng.version>7.12.0</testng.version>
         <allure.version>3.1.1</allure.version>
         <aspectj.version>1.9.27</aspectj.version>
-        <log4j.version>2.26.1</log4j.version>
+        <log4j2.version>2.26.1</log4j2.version>
+        <slf4j.version>2.0.20</slf4j.version>
 
     </properties>
 
@@ -44,21 +45,28 @@
             <artifactId>poi-ooxml</artifactId>
             <version>6.0.0</version>
         </dependency>
+     <!-- Logging -->
+     <!-- 1. Log4j2 API (What you import in Page Objects & Step Definitions) -->
+     <dependency>
+        <groupId>org.apache.logging.log4j</groupId>
+        <artifactId>log4j-api</artifactId>
+        <version>${log4j2.version}</version>
+     </dependency>
 
-        <!-- Log4j API -->
-        <dependency>
-            <groupId>org.apache.logging.log4j</groupId>
-            <artifactId>log4j-api</artifactId>
-            <version>${log4j.version}</version>
-        </dependency>
+     <!-- 2. Log4j2 Core Engine (Executes the logging & reads log4j2.xml) -->
+     <dependency>
+        <groupId>org.apache.logging.log4j</groupId>
+        <artifactId>log4j-core</artifactId>
+        <version>${log4j2.version}</version>
+     </dependency>
 
-        <!-- Log4j Core -->
-        <dependency>
-            <groupId>org.apache.logging.log4j</groupId>
-            <artifactId>log4j-core</artifactId>
-            <version>${log4j.version}</version>
-        </dependency>
-        
+     <!-- 3. Bridge for Selenium & Cucumber internal SLF4J logs -->
+     <dependency>
+        <groupId>org.apache.logging.log4j</groupId>
+        <artifactId>log4j-slf4j2-impl</artifactId>
+        <version>${log4j2.version}</version>
+     </dependency>
+            
         <!-- TestNG -->
         <dependency>
             <groupId>org.testng</groupId>
@@ -88,9 +96,6 @@
           <version>${allure.version}</version>
         </dependency>
         
-        
-        
-        
         <!-- Source: https://mvnrepository.com/artifact/org.apache.commons/commons-lang3 -->
         <dependency>
             <groupId>org.apache.commons</groupId>
@@ -106,7 +111,6 @@
             <version>2.22.0</version>
             <scope>compile</scope>
         </dependency>
-        
 
     </dependencies>
 
@@ -140,8 +144,11 @@
 
                 <configuration>
                      <suiteXmlFiles>
-                       <suiteXmlFile>crossbrowserparalleltesting.xml</suiteXmlFile>
+                        <!--   <suiteXmlFile>crossbrowserparalleltesting.xml</suiteXmlFile> -->
+                        <suiteXmlFile>Grouping.xml</suiteXmlFile> 
+                    
                      </suiteXmlFiles>
+
                     <!-- AspectJ Java Agent for Allure -->
                     <argLine>
                         -javaagent:"${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar"

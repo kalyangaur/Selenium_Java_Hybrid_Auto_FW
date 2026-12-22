@@ -1,19 +1,4 @@
-2026-11-19 23:04:32 [main] INFO  Log - Test execution started
-2026-11-19 23:04:39 [main] INFO  Log - Signup Login process started
-2026-11-19 23:05:04 [main] INFO  Log - Signup filling details started
-2026-11-19 23:05:12 [main] INFO  Log - Verify SignUp is successfull
-2026-11-19 23:05:12 [main] INFO  Log - Signup completed successfully
-2026-11-20 16:53:36 [main] INFO  Log - Test execution started
-2026-11-20 16:54:07 [main] ERROR Log - Test failed
-2026-11-20 16:54:29 [main] INFO  Log - Test execution started
-2026-11-20 16:55:11 [main] ERROR Log - Test failed
-2026-11-20 16:56:14 [main] INFO  Log - Test execution started
-2026-11-20 16:57:14 [main] ERROR Log - Test failed
-2026-11-20 16:57:49 [main] INFO  Log - Test execution started
-2026-11-20 16:58:09 [main] ERROR Log - Test failed
-2026-11-20 16:58:31 [main] INFO  Log - Test execution started
-2026-11-20 16:59:32 [main] ERROR Log - Test failed
-2026-11-20 16:59:52 [main] INFO  Log - Test execution started
+started
 2026-11-20 16:59:55 [main] INFO  Log - Signup Login process started
 2026-11-20 16:59:59 [main] INFO  Log - Signup filling details started
 2026-11-20 17:00:06 [main] INFO  Log - Verify SignUp is successfull

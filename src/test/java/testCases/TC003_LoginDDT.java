@@ -1,19 +1,15 @@
 package testCases;
 
-import java.io.FileReader;
 import java.io.IOException;
-import java.util.Properties;
 
 import org.apache.logging.log4j.Logger;
 import org.testng.Assert;
-import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
 import pageObject.HomePage;
 import pageObject.LoginPage;
 import utilities.DataProviders;
 import utilities.Log;
-import utilities.ReportingListener;
 
 /* Valid data - login success - test passed - logout
   * Valid data - login failed - test failed
@@ -22,7 +18,7 @@ import utilities.ReportingListener;
   *  Invalid data - login failed - test passed
   * */	
 
-public class TC003_LoginDDT extends Old_BaseClass
+public class TC003_LoginDDT extends BaseClass
  {
 	 Logger logger = Log.getLogger();
 	 

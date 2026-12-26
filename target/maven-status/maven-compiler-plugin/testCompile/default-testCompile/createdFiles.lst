@@ -5,7 +5,6 @@ utilities\ExcelUtility.class
 testCases\TC001_AccountSignupTest.class
 testCases\BaseClass.class
 pageObject\AccountSignupDetailsPage.class
-testCases\Old_BaseClass.class
 testCases\TC003_LoginDDT.class
 utilities\DataProviders.class
 utilities\ReportingListener.class

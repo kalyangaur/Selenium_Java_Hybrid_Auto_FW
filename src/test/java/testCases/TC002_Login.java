@@ -6,15 +6,13 @@ import java.util.Properties;
 
 import org.apache.logging.log4j.Logger;
 import org.testng.Assert;
-import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
 import pageObject.HomePage;
 import pageObject.LoginPage;
 import utilities.Log;
-import utilities.ReportingListener;
 
-public class TC002_Login  extends Old_BaseClass
+public class TC002_Login  extends BaseClass
 {
 	 Logger logger = Log.getLogger();
 	

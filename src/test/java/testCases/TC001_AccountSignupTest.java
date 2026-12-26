@@ -14,9 +14,7 @@ import pageObject.AccountSignupPage;
 import pageObject.HomePage;
 import utilities.Log;
 
-
-
-public class TC001_AccountSignupTest extends Old_BaseClass
+public class TC001_AccountSignupTest extends BaseClass
 {   
 	Logger logger = Log.getLogger();
 

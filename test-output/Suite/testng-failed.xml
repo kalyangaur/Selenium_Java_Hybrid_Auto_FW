@@ -15,10 +15,10 @@
     <classes>
       <class name="testCases.TC001_AccountSignupTest">
         <methods>
-          <include name="cleanAllureResults"/>
-          <include name="verify_AccountSignup"/>
           <include name="setup"/>
+          <include name="verify_AccountSignup"/>
           <include name="tearDown"/>
+          <include name="cleanAllureResults"/>
         </methods>
       </class> <!-- testCases.TC001_AccountSignupTest -->
     </classes>

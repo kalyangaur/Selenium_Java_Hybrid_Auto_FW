@@ -6,13 +6,11 @@ import org.openqa.selenium.support.FindBy;
 
 public class AccountSignupPage extends BasePage
 {
-
 	public AccountSignupPage(WebDriver driver) 
 	{
 		super(driver);
 	}
 
-	 
 	//SignUp elements
 	@FindBy(xpath="//input[@placeholder='Name']")
 	WebElement txtName;
@@ -37,6 +35,7 @@ public class AccountSignupPage extends BasePage
 	{
 		waitForClickable(btnSignup).click();
 		
+		//Other Mehtods to Click Button
 		//so12
 		//btnSignup.submit();
 

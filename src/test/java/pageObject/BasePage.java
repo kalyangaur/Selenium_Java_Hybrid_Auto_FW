@@ -13,7 +13,7 @@ import java.time.Duration;
 public class BasePage {
 	
 	protected final WebDriver driver;
-	private final WebDriverWait wait;
+	private   final WebDriverWait wait;
 	
 	public BasePage(WebDriver driver)
 	{

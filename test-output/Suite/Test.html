@@ -57,9 +57,9 @@ function toggleAllBoxes() {
 <tr>
 <td>Tests passed/Failed/Skipped:</td><td>0/0/1</td>
 </tr><tr>
-<td>Started on:</td><td>Thu Nov 26 18:22:05 IST 2026</td>
+<td>Started on:</td><td>Sat Dec 26 22:24:06 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>181 seconds (181672 ms)</td>
+<tr><td>Total time:</td><td>180 seconds (180558 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td>Sanity </td>
 </tr><tr>
@@ -77,7 +77,11 @@ function toggleAllBoxes() {
 </tr>
 <tr>
 <td title='testCases.TC001_AccountSignupTest.setup()'><b>setup</b><br>Test class: testCases.TC001_AccountSignupTest<br>Parameters: windows, chrome</td>
-<td><div><pre>org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. null 
+<td><div><pre>java.lang.IllegalStateException: Could not create a Selenium Grid session at http://localhost:4444. Confirm the Grid is running and ready (GET http://localhost:4444/status), and that this URL is reachable from the test process. For Docker tests use http://selenium-hub:4444; from Windows use http://localhost:4444.
+	at testCases.BaseClass.createRemoteDriver(BaseClass.java:190)
+	at testCases.BaseClass.setup(BaseClass.java:82)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. null 
 Host info: host: &apos;KGAUR&apos;, ip: &apos;192.168.31.43&apos;
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:726)
 	at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:310)
@@ -86,11 +90,11 @@ Host info: host: &apos;KGAUR&apos;, ip: &apos;192.168.31.43&apos;
 	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:212)
 	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:176)
 	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:172)
-	at testCases.Old_BaseClass.setup(Old_BaseClass.java:113)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at testCases.BaseClass.createRemoteDriver(BaseClass.java:186)
+	... 25 more
 Caused by: org.openqa.selenium.TimeoutException: java.util.concurrent.TimeoutException
 Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
 Driver info: driver.version: RemoteWebDriver
 	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:441)
 	at org.openqa.selenium.remote.tracing.TracedHttpClient.execute(TracedHttpClient.java:54)
@@ -100,25 +104,18 @@ Driver info: driver.version: RemoteWebDriver
 	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:228)
 	at org.openqa.selenium.remote.TracedCommandExecutor.execute(TracedCommandExecutor.java:52)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
-	... 31 more
+	... 32 more
 Caused by: java.util.concurrent.TimeoutException
 	at java.base/java.util.concurrent.CompletableFuture$Timeout.run(CompletableFuture.java:2828)
-	at java.base/java.util.concurrent.DelayScheduler$ScheduledForkJoinTask.compute(DelayScheduler.java:510)
-	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1659)
+	at java.base/java.util.concurrent.DelayScheduler$ScheduledForkJoinTask.compute(DelayScheduler.java:543)
+	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1662)
 	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
 	at java.base/java.util.concurrent.DelayScheduler.loop(DelayScheduler.java:325)
 	at java.base/java.util.concurrent.DelayScheduler.run(DelayScheduler.java:221)
-... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1779787990", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1779787990'><pre>org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. null 
-Host info: host: &apos;KGAUR&apos;, ip: &apos;192.168.31.43&apos;
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:726)
-	at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:310)
-	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:260)
-	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:190)
-	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:212)
-	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:176)
-	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:172)
-	at testCases.Old_BaseClass.setup(Old_BaseClass.java:113)
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace355977028", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace355977028'><pre>java.lang.IllegalStateException: Could not create a Selenium Grid session at http://localhost:4444. Confirm the Grid is running and ready (GET http://localhost:4444/status), and that this URL is reachable from the test process. For Docker tests use http://selenium-hub:4444; from Windows use http://localhost:4444.
+	at testCases.BaseClass.createRemoteDriver(BaseClass.java:190)
+	at testCases.BaseClass.setup(BaseClass.java:82)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -143,9 +140,20 @@ Host info: host: &apos;KGAUR&apos;, ip: &apos;192.168.31.43&apos;
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. null 
+Host info: host: &apos;KGAUR&apos;, ip: &apos;192.168.31.43&apos;
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:726)
+	at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:310)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:260)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:190)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:212)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:176)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:172)
+	at testCases.BaseClass.createRemoteDriver(BaseClass.java:186)
+	... 25 more
 Caused by: org.openqa.selenium.TimeoutException: java.util.concurrent.TimeoutException
 Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
 Driver info: driver.version: RemoteWebDriver
 	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:441)
 	at org.openqa.selenium.remote.tracing.TracedHttpClient.execute(TracedHttpClient.java:54)
@@ -155,17 +163,60 @@ Driver info: driver.version: RemoteWebDriver
 	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:228)
 	at org.openqa.selenium.remote.TracedCommandExecutor.execute(TracedCommandExecutor.java:52)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
-	... 31 more
+	... 32 more
 Caused by: java.util.concurrent.TimeoutException
 	at java.base/java.util.concurrent.CompletableFuture$Timeout.run(CompletableFuture.java:2828)
-	at java.base/java.util.concurrent.DelayScheduler$ScheduledForkJoinTask.compute(DelayScheduler.java:510)
-	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1659)
+	at java.base/java.util.concurrent.DelayScheduler$ScheduledForkJoinTask.compute(DelayScheduler.java:543)
+	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1662)
 	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
 	at java.base/java.util.concurrent.DelayScheduler.loop(DelayScheduler.java:325)
 	at java.base/java.util.concurrent.DelayScheduler.run(DelayScheduler.java:221)
 </pre></div></td>
-<td>181</td>
-<td>testCases.TC001_AccountSignupTest@19b07407</td></tr>
+<td>180</td>
+<td>testCases.TC001_AccountSignupTest@6f7a2a5</td></tr>
+<tr>
+<td title='testCases.TC001_AccountSignupTest.cleanAllureResults()'><b>cleanAllureResults</b><br>Test class: testCases.TC001_AccountSignupTest</td>
+<td><div><pre>java.nio.file.FileSystemException: allure-results: The process cannot access the file because it is being used by another process
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:92)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.implDelete(WindowsFileSystemProvider.java:269)
+	at java.base/sun.nio.fs.AbstractFileSystemProvider.delete(AbstractFileSystemProvider.java:105)
+	at java.base/java.nio.file.Files.delete(Files.java:1052)
+	at org.apache.commons.io.FileUtils.delete(FileUtils.java:1245)
+	at org.apache.commons.io.FileUtils.deleteDirectory(FileUtils.java:1265)
+	at testCases.BaseClass.cleanAllureResults(BaseClass.java:66)
+... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace187452043", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace187452043'><pre>java.nio.file.FileSystemException: allure-results: The process cannot access the file because it is being used by another process
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:92)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.implDelete(WindowsFileSystemProvider.java:269)
+	at java.base/sun.nio.fs.AbstractFileSystemProvider.delete(AbstractFileSystemProvider.java:105)
+	at java.base/java.nio.file.Files.delete(Files.java:1052)
+	at org.apache.commons.io.FileUtils.delete(FileUtils.java:1245)
+	at org.apache.commons.io.FileUtils.deleteDirectory(FileUtils.java:1265)
+	at testCases.BaseClass.cleanAllureResults(BaseClass.java:66)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>testCases.TC001_AccountSignupTest@6f7a2a5</td></tr>
 </table><p>
 <table width='100%' border='1' class='invocation-skipped'>
 <tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
@@ -177,7 +228,11 @@ Caused by: java.util.concurrent.TimeoutException
 </tr>
 <tr>
 <td title='testCases.TC001_AccountSignupTest.verify_AccountSignup()'><b>verify_AccountSignup</b><br>Test class: testCases.TC001_AccountSignupTest</td>
-<td><div><pre>org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. null 
+<td><div><pre>java.lang.IllegalStateException: Could not create a Selenium Grid session at http://localhost:4444. Confirm the Grid is running and ready (GET http://localhost:4444/status), and that this URL is reachable from the test process. For Docker tests use http://selenium-hub:4444; from Windows use http://localhost:4444.
+	at testCases.BaseClass.createRemoteDriver(BaseClass.java:190)
+	at testCases.BaseClass.setup(BaseClass.java:82)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. null 
 Host info: host: &apos;KGAUR&apos;, ip: &apos;192.168.31.43&apos;
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:726)
 	at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:310)
@@ -186,11 +241,11 @@ Host info: host: &apos;KGAUR&apos;, ip: &apos;192.168.31.43&apos;
 	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:212)
 	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:176)
 	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:172)
-	at testCases.Old_BaseClass.setup(Old_BaseClass.java:113)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at testCases.BaseClass.createRemoteDriver(BaseClass.java:186)
+	... 25 more
 Caused by: org.openqa.selenium.TimeoutException: java.util.concurrent.TimeoutException
 Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
 Driver info: driver.version: RemoteWebDriver
 	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:441)
 	at org.openqa.selenium.remote.tracing.TracedHttpClient.execute(TracedHttpClient.java:54)
@@ -200,25 +255,18 @@ Driver info: driver.version: RemoteWebDriver
 	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:228)
 	at org.openqa.selenium.remote.TracedCommandExecutor.execute(TracedCommandExecutor.java:52)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
-	... 31 more
+	... 32 more
 Caused by: java.util.concurrent.TimeoutException
 	at java.base/java.util.concurrent.CompletableFuture$Timeout.run(CompletableFuture.java:2828)
-	at java.base/java.util.concurrent.DelayScheduler$ScheduledForkJoinTask.compute(DelayScheduler.java:510)
-	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1659)
+	at java.base/java.util.concurrent.DelayScheduler$ScheduledForkJoinTask.compute(DelayScheduler.java:543)
+	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1662)
 	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
 	at java.base/java.util.concurrent.DelayScheduler.loop(DelayScheduler.java:325)
 	at java.base/java.util.concurrent.DelayScheduler.run(DelayScheduler.java:221)
-... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1807899330", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1807899330'><pre>org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. null 
-Host info: host: &apos;KGAUR&apos;, ip: &apos;192.168.31.43&apos;
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:726)
-	at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:310)
-	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:260)
-	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:190)
-	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:212)
-	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:176)
-	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:172)
-	at testCases.Old_BaseClass.setup(Old_BaseClass.java:113)
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace40514511", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace40514511'><pre>java.lang.IllegalStateException: Could not create a Selenium Grid session at http://localhost:4444. Confirm the Grid is running and ready (GET http://localhost:4444/status), and that this URL is reachable from the test process. For Docker tests use http://selenium-hub:4444; from Windows use http://localhost:4444.
+	at testCases.BaseClass.createRemoteDriver(BaseClass.java:190)
+	at testCases.BaseClass.setup(BaseClass.java:82)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -243,9 +291,20 @@ Host info: host: &apos;KGAUR&apos;, ip: &apos;192.168.31.43&apos;
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. null 
+Host info: host: &apos;KGAUR&apos;, ip: &apos;192.168.31.43&apos;
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:726)
+	at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:310)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:260)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:190)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:212)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:176)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:172)
+	at testCases.BaseClass.createRemoteDriver(BaseClass.java:186)
+	... 25 more
 Caused by: org.openqa.selenium.TimeoutException: java.util.concurrent.TimeoutException
 Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
 Driver info: driver.version: RemoteWebDriver
 	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:441)
 	at org.openqa.selenium.remote.tracing.TracedHttpClient.execute(TracedHttpClient.java:54)
@@ -255,17 +314,17 @@ Driver info: driver.version: RemoteWebDriver
 	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:228)
 	at org.openqa.selenium.remote.TracedCommandExecutor.execute(TracedCommandExecutor.java:52)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
-	... 31 more
+	... 32 more
 Caused by: java.util.concurrent.TimeoutException
 	at java.base/java.util.concurrent.CompletableFuture$Timeout.run(CompletableFuture.java:2828)
-	at java.base/java.util.concurrent.DelayScheduler$ScheduledForkJoinTask.compute(DelayScheduler.java:510)
-	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1659)
+	at java.base/java.util.concurrent.DelayScheduler$ScheduledForkJoinTask.compute(DelayScheduler.java:543)
+	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1662)
 	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
 	at java.base/java.util.concurrent.DelayScheduler.loop(DelayScheduler.java:325)
 	at java.base/java.util.concurrent.DelayScheduler.run(DelayScheduler.java:221)
 </pre></div></td>
 <td>0</td>
-<td>testCases.TC001_AccountSignupTest@19b07407</td></tr>
+<td>testCases.TC001_AccountSignupTest@6f7a2a5</td></tr>
 </table><p>
 </body>
 </html>

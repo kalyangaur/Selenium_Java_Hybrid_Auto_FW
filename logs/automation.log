@@ -511,3 +511,355 @@ Session ID: 8c3a7f48aaf66cca0289ed51de28e77e
 2026-12-09 15:34:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
 2026-12-09 15:34:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
 2026-12-09 15:34:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:45:58 [main] INFO  Utils - [TestNG] Running:
+  D:\Projects\Eclipse Workspace\Selenium_Java_Hybrid_Auto_FW\Grouping.xml
+
+2026-12-26 16:45:58 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:45:58 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:45:58 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:45:58 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:45:58 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:45:58 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:45:58 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:45:58 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 10 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-12-26 16:48:05 [main] INFO  Utils - [TestNG] Running:
+  C:\Users\kalya\AppData\Local\Temp\testng-eclipse-1028523951\testng-customsuite.xml
+
+2026-12-26 16:48:05 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:48:05 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:48:05 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:48:05 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:48:05 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:48:05 [main] INFO  Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2026-12-26 16:48:06 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@539316bb: 34 ms
+2026-12-26 16:48:06 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@1e120628: 14 ms
+2026-12-26 16:48:06 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@50a7c72b: 10 ms
+2026-12-26 16:48:06 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@7aae1170: 7 ms
+2026-12-26 16:48:06 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@11399548: 4 ms
+2026-12-26 16:48:06 [main] INFO  Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@610fbe1c: 0 ms
+2026-12-26 16:54:31 [main] INFO  Utils - [TestNG] Running:
+  D:\Projects\Eclipse Workspace\Selenium_Java_Hybrid_Auto_FW\Grouping.xml
+
+2026-12-26 16:54:31 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:54:31 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:54:31 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:54:31 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:54:31 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:54:31 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:54:31 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:54:31 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:55:41 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:55:41 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:55:41 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:55:41 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:55:41 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:55:41 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:55:41 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 16:55:41 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:10:03 [main] INFO  Utils - [TestNG] Running:
+  D:\Projects\Eclipse Workspace\Selenium_Java_Hybrid_Auto_FW\Grouping.xml
+
+2026-12-26 17:10:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:10:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:10:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:10:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:10:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:10:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:10:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:10:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:10:15 [main] INFO  Log - Test execution started
+2026-12-26 17:10:17 [main] INFO  Log - Signup Login process started
+2026-12-26 17:10:19 [main] INFO  Log - Signup filling details started
+2026-12-26 17:10:25 [main] INFO  Log - Verify SignUp is successfull
+2026-12-26 17:10:25 [main] INFO  Log - Signup completed successfully
+2026-12-26 17:50:16 [main] INFO  Utils - [TestNG] Running:
+  D:\Projects\Eclipse Workspace\Selenium_Java_Hybrid_Auto_FW\Grouping.xml
+
+2026-12-26 17:50:16 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:50:16 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:50:16 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:50:16 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:50:16 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:50:16 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:50:16 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:50:16 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 17:50:27 [main] INFO  Log - Test execution started
+2026-12-26 17:50:29 [main] INFO  Log - Signup Login process started
+2026-12-26 17:50:31 [main] INFO  Log - Signup filling details started
+2026-12-26 17:50:35 [main] INFO  Log - Verify SignUp is successfull
+2026-12-26 17:50:36 [main] INFO  Log - Signup completed successfully
+2026-12-26 18:20:54 [main] INFO  Utils - [TestNG] Running:
+  D:\Projects\Eclipse Workspace\Selenium_Java_Hybrid_Auto_FW\SeleniumGrid_Docker.xml
+
+2026-12-26 18:20:54 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:20:54 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:20:54 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:20:54 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:20:54 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:20:54 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:20:54 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:20:54 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:21:09 [main] INFO  Log - Test execution TC002_Login started
+2026-12-26 18:21:11 [main] INFO  Log - Login process started
+2026-12-26 18:21:22 [main] INFO  Log - Login Successfull
+2026-12-26 18:21:22 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:21:22 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:21:22 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:21:22 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:21:22 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:21:22 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:21:22 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:21:22 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:21:45 [main] INFO  Log - Test execution TC002_Login started
+2026-12-26 18:21:51 [main] INFO  Log - Login process started
+2026-12-26 18:21:56 [main] INFO  Log - Login Successfull
+2026-12-26 18:24:02 [main] INFO  Utils - [TestNG] Running:
+  D:\Projects\Eclipse Workspace\Selenium_Java_Hybrid_Auto_FW\SeleniumGrid_Docker.xml
+
+2026-12-26 18:24:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:24:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:24:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:24:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:24:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:24:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:24:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:24:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:24:12 [main] INFO  Log - Test execution TC002_Login started
+2026-12-26 18:24:14 [main] INFO  Log - Login process started
+2026-12-26 18:24:19 [main] INFO  Log - Login Successfull
+2026-12-26 18:24:19 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:24:19 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:24:19 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:24:19 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:24:19 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:24:19 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:24:19 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:24:19 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:24:36 [main] INFO  Log - Test execution TC002_Login started
+2026-12-26 18:24:42 [main] INFO  Log - Login process started
+2026-12-26 18:24:51 [main] INFO  Log - Login Successfull
+2026-12-26 18:52:48 [main] INFO  Utils - [TestNG] Running:
+  D:\Projects\Eclipse Workspace\Selenium_Java_Hybrid_Auto_FW\SeleniumGrid_Docker.xml
+
+2026-12-26 18:52:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:52:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:52:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:52:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:52:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:52:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:52:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:52:48 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:53:05 [main] INFO  Log - Test execution TC002_Login started
+2026-12-26 18:53:07 [main] INFO  Log - Login process started
+2026-12-26 18:53:14 [main] INFO  Log - Login Successfull
+2026-12-26 18:53:14 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:53:14 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:53:14 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:53:14 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:53:14 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:53:14 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:53:14 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:53:14 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:53:32 [main] INFO  Log - Test execution TC002_Login started
+2026-12-26 18:53:34 [main] INFO  Log - Login process started
+2026-12-26 18:53:51 [main] INFO  Log - Login Successfull
+2026-12-26 18:56:02 [main] INFO  Utils - [TestNG] Running:
+  D:\Projects\Eclipse Workspace\Selenium_Java_Hybrid_Auto_FW\SeleniumGrid_Docker.xml
+
+2026-12-26 18:56:02 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:56:02 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:56:02 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:56:02 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:56:02 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:56:02 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:56:02 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:56:02 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:56:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:56:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:56:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:56:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:56:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:56:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:56:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 18:56:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:00:01 [main] INFO  Utils - [TestNG] Running:
+  D:\Projects\Eclipse Workspace\Selenium_Java_Hybrid_Auto_FW\SeleniumGrid_Docker.xml
+
+2026-12-26 19:00:01 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:00:01 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:00:01 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:00:01 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:00:01 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:00:01 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:00:01 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:00:01 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:00:02 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:00:02 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:00:02 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:00:02 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:00:02 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:00:02 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:00:02 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:00:02 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:10:10 [main] INFO  Utils - [TestNG] Running:
+  D:\Projects\Eclipse Workspace\Selenium_Java_Hybrid_Auto_FW\SeleniumGrid_Docker.xml
+
+2026-12-26 19:10:10 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:10:10 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:10:10 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:10:10 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:10:10 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:10:10 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:10:10 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:10:10 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:10:11 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:10:11 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:10:11 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:10:11 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:10:11 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:10:11 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:10:11 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:10:11 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:18:02 [main] INFO  Utils - [TestNG] Running:
+  D:\Projects\Eclipse Workspace\Selenium_Java_Hybrid_Auto_FW\SeleniumGrid_Docker.xml
+
+2026-12-26 19:18:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:18:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:18:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:18:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:18:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:18:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:18:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:18:03 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:18:04 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:18:04 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:18:04 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:18:04 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:18:04 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:18:04 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:18:04 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 19:18:04 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:50:25 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:50:25 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:50:25 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:50:25 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:50:25 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:50:25 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:50:25 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:50:25 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:50:41 [main] INFO  Log - Test execution started
+2026-12-26 13:50:44 [main] INFO  Log - Signup Login process started
+2026-12-26 13:50:46 [main] INFO  Log - Signup filling details started
+2026-12-26 13:50:51 [main] INFO  Log - Verify SignUp is successfull
+2026-12-26 13:50:51 [main] INFO  Log - Signup completed successfully
+2026-12-26 13:51:23 [main] INFO  Log - Test execution TC002_Login started
+2026-12-26 13:51:27 [main] INFO  Log - Login process started
+2026-12-26 13:51:34 [main] INFO  Log - Login Successfull
+2026-12-26 13:51:57 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:51:57 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:51:57 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:51:57 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:51:57 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:51:57 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:51:57 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:51:57 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 13:52:15 [main] INFO  Log - Test execution started
+2026-12-26 13:52:18 [main] INFO  Log - Signup Login process started
+2026-12-26 13:52:21 [main] INFO  Log - Signup filling details started
+2026-12-26 13:52:29 [main] INFO  Log - Verify SignUp is successfull
+2026-12-26 13:52:29 [main] INFO  Log - Signup completed successfully
+2026-12-26 13:52:39 [main] INFO  Log - Test execution TC002_Login started
+2026-12-26 13:52:42 [main] INFO  Log - Login process started
+2026-12-26 13:52:46 [main] INFO  Log - Login Successfull
+2026-12-26 21:53:59 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 21:53:59 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 21:53:59 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 21:53:59 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 21:53:59 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 21:53:59 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 21:53:59 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 21:53:59 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 21:54:50 [main] INFO  Log - Test execution started
+2026-12-26 21:54:53 [main] INFO  Log - Signup Login process started
+2026-12-26 21:54:56 [main] INFO  Log - Signup filling details started
+2026-12-26 21:55:01 [main] INFO  Log - Verify SignUp is successfull
+2026-12-26 21:55:01 [main] INFO  Log - Signup completed successfully
+2026-12-26 21:55:22 [main] INFO  Log - Test execution TC002_Login started
+2026-12-26 21:55:23 [main] INFO  Log - Login process started
+2026-12-26 21:56:25 [main] INFO  Log - Test execution TC003_LoginDDT started
+2026-12-26 21:56:29 [main] INFO  Log - Login process started
+2026-12-26 21:56:39 [main] INFO  Log - Login Successfull with Valid Data
+2026-12-26 21:56:39 [main] INFO  Log - Execution of TC003_LoginDDT test case is completed
+2026-12-26 21:56:39 [main] INFO  Log - Test execution TC003_LoginDDT started
+2026-12-26 21:56:42 [main] INFO  Log - Login process started
+2026-12-26 21:56:50 [main] INFO  Log - Login unSuccessfull as data is Invalid
+2026-12-26 21:56:50 [main] INFO  Log - Execution of TC003_LoginDDT test case is completed
+2026-12-26 21:56:50 [main] INFO  Log - Test execution TC003_LoginDDT started
+2026-12-26 21:56:53 [main] INFO  Log - Login process started
+2026-12-26 21:57:00 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 21:57:00 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 21:57:00 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 21:57:00 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 21:57:00 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 21:57:00 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 21:57:00 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 21:57:00 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 21:57:13 [main] INFO  Log - Test execution started
+2026-12-26 21:57:15 [main] INFO  Log - Signup Login process started
+2026-12-26 21:57:19 [main] INFO  Log - Signup filling details started
+2026-12-26 21:57:27 [main] INFO  Log - Verify SignUp is successfull
+2026-12-26 21:57:27 [main] INFO  Log - Signup completed successfully
+2026-12-26 21:57:50 [main] INFO  Log - Test execution TC002_Login started
+2026-12-26 21:57:53 [main] INFO  Log - Login process started
+2026-12-26 22:00:12 [main] INFO  Log - Login Successfull
+2026-12-26 22:02:09 [main] INFO  Log - Test execution TC003_LoginDDT started
+2026-12-26 22:02:12 [main] INFO  Log - Login process started
+2026-12-26 22:02:21 [main] INFO  Log - Login Successfull with Valid Data
+2026-12-26 22:02:21 [main] INFO  Log - Execution of TC003_LoginDDT test case is completed
+2026-12-26 22:02:21 [main] INFO  Log - Test execution TC003_LoginDDT started
+2026-12-26 22:02:24 [main] INFO  Log - Login process started
+2026-12-26 22:02:32 [main] INFO  Log - Login unSuccessfull as data is Invalid
+2026-12-26 22:02:32 [main] INFO  Log - Execution of TC003_LoginDDT test case is completed
+2026-12-26 22:02:32 [main] INFO  Log - Test execution TC003_LoginDDT started
+2026-12-26 22:02:34 [main] INFO  Log - Login process started
+2026-12-26 22:24:06 [main] INFO  Utils - [TestNG] Running:
+  D:\Projects\Eclipse Workspace\Selenium_Java_Hybrid_Auto_FW\Grouping.xml
+
+2026-12-26 22:24:06 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 22:24:06 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 22:24:06 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 22:24:06 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 22:24:06 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 22:24:06 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 22:24:06 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-26 22:24:06 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running

@@ -12,10 +12,9 @@
      
      <groups>
       <run>
-       <!--<include name="Sanity"></include>-->
-        <include name="Regression"></include> 
-        <!--  exclude name="regression"></exclude>-->
-        <!-- include name = "functional"></include> -->
+        <include name="Sanity"/>
+        <include name="Regression"/>
+        <include name="DataDriven"/>
       </run>
     </groups>
     
@@ -34,10 +33,9 @@
      
      <groups>
       <run>
-       <!--<include name="Sanity"></include>-->
-        <include name="Regression"></include> 
-        <!--  exclude name="regression"></exclude>-->
-        <!-- include name = "functional"></include> -->
+        <include name="Sanity"/>
+        <include name="Regression"/>
+        <include name="DataDriven"/>
       </run>
     </groups>
     

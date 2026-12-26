@@ -18,6 +18,7 @@ import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.chromium.ChromiumOptions;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.edge.EdgeOptions;
+import org.openqa.selenium.WebDriverException;
 import org.openqa.selenium.remote.CapabilityType;
 import org.openqa.selenium.remote.RemoteWebDriver;
 import org.testng.annotations.AfterClass;
@@ -72,7 +73,8 @@ public class BaseClass
     {
         p = loadConfig();
 
-        String env = p.getProperty("execution_env", "local").trim();
+        String env = System.getProperty("execution_env",
+                System.getenv().getOrDefault("EXECUTION_ENV", p.getProperty("execution_env", "local"))).trim();
         boolean headless = isHeadless();
 
         if (env.equalsIgnoreCase("remote"))
@@ -159,7 +161,8 @@ public class BaseClass
         {
             return new EdgeDriver((EdgeOptions) options);
         }
-        return new ChromeDriver((ChromeOptions) options);
+        
+        return new ChromeDriver((ChromeOptions) options); // Default Browser
     }
 
     private WebDriver createRemoteDriver(String os, String br, boolean headless) throws IOException
@@ -178,7 +181,17 @@ public class BaseClass
         }
 
         String remoteUrl = System.getenv().getOrDefault("SELENIUM_REMOTE_URL", "http://localhost:4444");
-        return new RemoteWebDriver(URI.create(remoteUrl).toURL(), options);
+        try
+        {
+            return new RemoteWebDriver(URI.create(remoteUrl).toURL(), options);
+        }
+        catch (WebDriverException e)
+        {
+            throw new IllegalStateException("Could not create a Selenium Grid session at " + remoteUrl
+                    + ". Confirm the Grid is running and ready (GET " + remoteUrl
+                    + "/status), and that this URL is reachable from the test process."
+                    + " For Docker tests use http://selenium-hub:4444; from Windows use http://localhost:4444.", e);
+        }
     }
 
     private ChromiumOptions<?> newOptions(String br)
@@ -197,9 +210,12 @@ public class BaseClass
 
     private Platform resolvePlatform(String os)
     {
-        if ("windows".equalsIgnoreCase(os)) return Platform.WIN11;
-        if ("linux".equalsIgnoreCase(os))   return Platform.LINUX;
-        if ("mac".equalsIgnoreCase(os))     return Platform.MAC;
+        if ("windows".equalsIgnoreCase(os)) 
+        	return Platform.WIN11;
+        if ("linux".equalsIgnoreCase(os))   
+        	return Platform.LINUX;
+        if ("mac".equalsIgnoreCase(os))    
+        	return Platform.MAC;
 
         System.out.println("No matching OS for '" + os + "', platform not set");
         return null;

@@ -13,7 +13,6 @@ public class LoginPage extends BasePage
 	public LoginPage(WebDriver driver) 
 	{
 		super(driver);
-		// TODO Auto-generated constructor stub
 	}
 
 	
@@ -34,7 +33,7 @@ public class LoginPage extends BasePage
 	@FindBy(xpath="//a[normalize-space()='Logout']")
 	WebElement lnkLogout;
 	 
-	//Login Page Methods
+	//Login Page - Methods(Lowest operation Methods)
 	public void setEmail(String emailID)
 	{
 		waitForVisibility(txtEmailID).sendKeys(emailID);

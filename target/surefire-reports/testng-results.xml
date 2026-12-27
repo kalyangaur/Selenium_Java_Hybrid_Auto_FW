@@ -1,437 +1,351 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="10" passed="7" failed="3" skipped="0">
+<testng-results ignored="0" total="10" passed="8" failed="2" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-26T21:53:59 IST" name="Suite" finished-at="2026-12-26T22:02:42 IST" duration-ms="523459">
+  <suite started-at="2026-12-27T12:28:26 IST" name="Suite" finished-at="2026-12-27T12:33:18 IST" duration-ms="292059">
     <groups>
       <group name="Master">
-        <method signature="TC001_AccountSignupTest.verify_AccountSignup()[pri:1, instance:testCases.TC001_AccountSignupTest@359066bc]" name="verify_AccountSignup" class="testCases.TC001_AccountSignupTest"/>
-        <method signature="TC002_Login.verify_login()[pri:1, instance:testCases.TC002_Login@459003a0]" name="verify_login" class="testCases.TC002_Login"/>
-        <method signature="TC003_LoginDDT.verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@d325518]" name="verify_loginDDT" class="testCases.TC003_LoginDDT"/>
-        <method signature="TC001_AccountSignupTest.verify_AccountSignup()[pri:1, instance:testCases.TC001_AccountSignupTest@32227215]" name="verify_AccountSignup" class="testCases.TC001_AccountSignupTest"/>
-        <method signature="TC002_Login.verify_login()[pri:1, instance:testCases.TC002_Login@108e9837]" name="verify_login" class="testCases.TC002_Login"/>
-        <method signature="TC003_LoginDDT.verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@79a201cf]" name="verify_loginDDT" class="testCases.TC003_LoginDDT"/>
+        <method signature="TC001_AccountSignupTest.verify_AccountSignup()[pri:1, instance:testCases.TC001_AccountSignupTest@44faa4f2]" name="verify_AccountSignup" class="testCases.TC001_AccountSignupTest"/>
+        <method signature="TC002_Login.verify_login()[pri:1, instance:testCases.TC002_Login@6bfbab1c]" name="verify_login" class="testCases.TC002_Login"/>
+        <method signature="TC003_LoginDDT.verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@7944c323]" name="verify_loginDDT" class="testCases.TC003_LoginDDT"/>
+        <method signature="TC001_AccountSignupTest.verify_AccountSignup()[pri:1, instance:testCases.TC001_AccountSignupTest@34c76167]" name="verify_AccountSignup" class="testCases.TC001_AccountSignupTest"/>
+        <method signature="TC002_Login.verify_login()[pri:1, instance:testCases.TC002_Login@68aa1164]" name="verify_login" class="testCases.TC002_Login"/>
+        <method signature="TC003_LoginDDT.verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@711fbcef]" name="verify_loginDDT" class="testCases.TC003_LoginDDT"/>
       </group> <!-- Master -->
       <group name="Sanity">
-        <method signature="TC001_AccountSignupTest.verify_AccountSignup()[pri:1, instance:testCases.TC001_AccountSignupTest@359066bc]" name="verify_AccountSignup" class="testCases.TC001_AccountSignupTest"/>
-        <method signature="TC001_AccountSignupTest.verify_AccountSignup()[pri:1, instance:testCases.TC001_AccountSignupTest@32227215]" name="verify_AccountSignup" class="testCases.TC001_AccountSignupTest"/>
+        <method signature="TC001_AccountSignupTest.verify_AccountSignup()[pri:1, instance:testCases.TC001_AccountSignupTest@44faa4f2]" name="verify_AccountSignup" class="testCases.TC001_AccountSignupTest"/>
+        <method signature="TC001_AccountSignupTest.verify_AccountSignup()[pri:1, instance:testCases.TC001_AccountSignupTest@34c76167]" name="verify_AccountSignup" class="testCases.TC001_AccountSignupTest"/>
       </group> <!-- Sanity -->
       <group name="DataDriven">
-        <method signature="TC003_LoginDDT.verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@d325518]" name="verify_loginDDT" class="testCases.TC003_LoginDDT"/>
-        <method signature="TC003_LoginDDT.verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@79a201cf]" name="verify_loginDDT" class="testCases.TC003_LoginDDT"/>
+        <method signature="TC003_LoginDDT.verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@7944c323]" name="verify_loginDDT" class="testCases.TC003_LoginDDT"/>
+        <method signature="TC003_LoginDDT.verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@711fbcef]" name="verify_loginDDT" class="testCases.TC003_LoginDDT"/>
       </group> <!-- DataDriven -->
       <group name="Regression">
-        <method signature="TC002_Login.verify_login()[pri:1, instance:testCases.TC002_Login@459003a0]" name="verify_login" class="testCases.TC002_Login"/>
-        <method signature="TC002_Login.verify_login()[pri:1, instance:testCases.TC002_Login@108e9837]" name="verify_login" class="testCases.TC002_Login"/>
+        <method signature="TC002_Login.verify_login()[pri:1, instance:testCases.TC002_Login@6bfbab1c]" name="verify_login" class="testCases.TC002_Login"/>
+        <method signature="TC002_Login.verify_login()[pri:1, instance:testCases.TC002_Login@68aa1164]" name="verify_login" class="testCases.TC002_Login"/>
       </group> <!-- Regression -->
     </groups>
-    <test started-at="2026-12-26T21:53:59 IST" name="SeleniumGrid-Docker-Test" finished-at="2026-12-26T21:57:00 IST" duration-ms="181305">
+    <test started-at="2026-12-27T12:28:26 IST" name="SeleniumGrid-Docker-Test" finished-at="2026-12-27T12:30:33 IST" duration-ms="126976">
       <class name="testCases.TC001_AccountSignupTest">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_AccountSignupTest@359066bc]" started-at="2026-12-26T21:53:59 IST" name="setup" finished-at="2026-12-26T21:54:50 IST" duration-ms="51420" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_AccountSignupTest@44faa4f2]" started-at="2026-12-27T12:28:26 IST" name="setup" finished-at="2026-12-27T12:28:42 IST" duration-ms="16243" status="PASS">
           <params>
             <param index="0">
-              <value>
-                <![CDATA[linux]]>
-              </value>
+              <value><![CDATA[linux]]></value>
             </param>
             <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
+              <value><![CDATA[chrome]]></value>
+            </param>
+            <param index="2">
+              <value><![CDATA[]]></value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verify_AccountSignup()[pri:1, instance:testCases.TC001_AccountSignupTest@359066bc]" started-at="2026-12-26T21:54:50 IST" name="verify_AccountSignup" finished-at="2026-12-26T21:55:01 IST" duration-ms="11043" status="PASS">
+        <test-method signature="verify_AccountSignup()[pri:1, instance:testCases.TC001_AccountSignupTest@44faa4f2]" started-at="2026-12-27T12:28:42 IST" name="verify_AccountSignup" finished-at="2026-12-27T12:28:54 IST" duration-ms="11257" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_AccountSignup -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC001_AccountSignupTest@359066bc]" started-at="2026-12-26T21:55:01 IST" name="tearDown" finished-at="2026-12-26T21:55:02 IST" duration-ms="107" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC001_AccountSignupTest@44faa4f2]" started-at="2026-12-27T12:28:54 IST" name="tearDown" finished-at="2026-12-27T12:28:54 IST" duration-ms="155" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- testCases.TC001_AccountSignupTest -->
       <class name="testCases.TC003_LoginDDT">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC003_LoginDDT@d325518]" started-at="2026-12-26T21:55:34 IST" name="setup" finished-at="2026-12-26T21:56:21 IST" duration-ms="47737" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC003_LoginDDT@7944c323]" started-at="2026-12-27T12:29:33 IST" name="setup" finished-at="2026-12-27T12:29:51 IST" duration-ms="18260" status="PASS">
           <params>
             <param index="0">
-              <value>
-                <![CDATA[linux]]>
-              </value>
+              <value><![CDATA[linux]]></value>
             </param>
             <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
+              <value><![CDATA[chrome]]></value>
+            </param>
+            <param index="2">
+              <value><![CDATA[]]></value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@d325518]" started-at="2026-12-26T21:56:25 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-12-26T21:56:39 IST" duration-ms="14282" status="PASS">
+        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@7944c323]" started-at="2026-12-27T12:29:52 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-12-27T12:30:12 IST" duration-ms="19777" status="PASS">
           <params>
             <param index="0">
-              <value>
-                <![CDATA[Jimcarry20Nov@gmail.com]]>
-              </value>
+              <value><![CDATA[Jimcarry20Nov@gmail.com]]></value>
             </param>
             <param index="1">
-              <value>
-                <![CDATA[Apple123]]>
-              </value>
+              <value><![CDATA[Apple123]]></value>
             </param>
             <param index="2">
-              <value>
-                <![CDATA[Valid]]>
-              </value>
+              <value><![CDATA[Valid]]></value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_loginDDT -->
-        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@d325518]" started-at="2026-12-26T21:56:39 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-12-26T21:56:50 IST" duration-ms="10556" status="PASS">
+        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@7944c323]" started-at="2026-12-27T12:30:12 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-12-27T12:30:24 IST" duration-ms="11962" status="PASS">
           <params>
             <param index="0">
-              <value>
-                <![CDATA[Johncook@gmail.com]]>
-              </value>
+              <value><![CDATA[Johncook@gmail.com]]></value>
             </param>
             <param index="1">
-              <value>
-                <![CDATA[Papaya234]]>
-              </value>
+              <value><![CDATA[Papaya234]]></value>
             </param>
             <param index="2">
-              <value>
-                <![CDATA[Invalid]]>
-              </value>
+              <value><![CDATA[Invalid]]></value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_loginDDT -->
-        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@d325518]" started-at="2026-12-26T21:56:50 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-12-26T21:57:00 IST" duration-ms="9740" status="FAIL">
+        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@7944c323]" started-at="2026-12-27T12:30:24 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-12-27T12:30:33 IST" duration-ms="8816" status="FAIL">
           <params>
             <param index="0">
-              <value>
-                <![CDATA[Tomcruze@gmail.com]]>
-              </value>
+              <value><![CDATA[Tomcruze@gmail.com]]></value>
             </param>
             <param index="1">
-              <value>
-                <![CDATA[Ornage234]]>
-              </value>
+              <value><![CDATA[Ornage234]]></value>
             </param>
             <param index="2">
-              <value>
-                <![CDATA[Valid]]>
-              </value>
+              <value><![CDATA[Valid]]></value>
             </param>
           </params>
           <exception class="java.lang.AssertionError">
             <message>
-              <![CDATA[expected [true] but found [false]]]>
+              <![CDATA[[Valid credentials should log in] 
+Expecting value to be true but was false]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
-at org.testng.Assert.fail(Assert.java:111)
-at org.testng.Assert.failNotEquals(Assert.java:1590)
-at org.testng.Assert.assertTrue(Assert.java:57)
-at org.testng.Assert.assertTrue(Assert.java:67)
-at testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:58)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:744)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
-at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
-at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
-at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
-at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
-at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
-at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+              <![CDATA[java.lang.AssertionError: [Valid credentials should log in] 
+Expecting value to be true but was false
+	at testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:60)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
 ]]>
             </full-stacktrace>
           </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_loginDDT -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC003_LoginDDT@d325518]" started-at="2026-12-26T21:57:00 IST" name="tearDown" finished-at="2026-12-26T21:57:00 IST" duration-ms="84" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC003_LoginDDT@7944c323]" started-at="2026-12-27T12:30:33 IST" name="tearDown" finished-at="2026-12-27T12:30:33 IST" duration-ms="87" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- testCases.TC003_LoginDDT -->
       <class name="testCases.TC002_Login">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_Login@459003a0]" started-at="2026-12-26T21:55:02 IST" name="setup" finished-at="2026-12-26T21:55:22 IST" duration-ms="20075" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_Login@6bfbab1c]" started-at="2026-12-27T12:28:54 IST" name="setup" finished-at="2026-12-27T12:29:12 IST" duration-ms="18253" status="PASS">
           <params>
             <param index="0">
-              <value>
-                <![CDATA[linux]]>
-              </value>
+              <value><![CDATA[linux]]></value>
             </param>
             <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
+              <value><![CDATA[chrome]]></value>
+            </param>
+            <param index="2">
+              <value><![CDATA[]]></value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verify_login()[pri:1, instance:testCases.TC002_Login@459003a0]" started-at="2026-12-26T21:55:22 IST" name="verify_login" finished-at="2026-12-26T21:55:33 IST" duration-ms="11633" status="FAIL">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[null]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: null
-at org.testng.Assert.fail(Assert.java:111)
-at org.testng.Assert.fail(Assert.java:116)
-at testCases.TC002_Login.verify_login(TC002_Login.java:53)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:744)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
-at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
-at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
-at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
-at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
-at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
-at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
+        <test-method signature="verify_login()[pri:1, instance:testCases.TC002_Login@6bfbab1c]" started-at="2026-12-27T12:29:12 IST" name="verify_login" finished-at="2026-12-27T12:29:33 IST" duration-ms="20533" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_login -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC002_Login@459003a0]" started-at="2026-12-26T21:55:33 IST" name="tearDown" finished-at="2026-12-26T21:55:34 IST" duration-ms="145" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC002_Login@6bfbab1c]" started-at="2026-12-27T12:29:33 IST" name="tearDown" finished-at="2026-12-27T12:29:33 IST" duration-ms="88" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- testCases.TC002_Login -->
     </test> <!-- SeleniumGrid-Docker-Test -->
-    <test started-at="2026-12-26T21:57:00 IST" name="SeleniumGrid-Docker-Test2" finished-at="2026-12-26T22:02:42 IST" duration-ms="342114">
+    <test started-at="2026-12-27T12:30:33 IST" name="SeleniumGrid-Docker-Test2" finished-at="2026-12-27T12:33:18 IST" duration-ms="165014">
       <class name="testCases.TC001_AccountSignupTest">
-        <test-method is-config="true" signature="cleanAllureResults()[pri:0, instance:testCases.TC001_AccountSignupTest@32227215]" started-at="2026-12-26T21:53:59 IST" name="cleanAllureResults" finished-at="2026-12-26T21:53:59 IST" duration-ms="116" status="PASS">
+        <test-method is-config="true" signature="cleanAllureResults()[pri:0, instance:testCases.TC001_AccountSignupTest@34c76167]" started-at="2026-12-27T12:28:26 IST" name="cleanAllureResults" finished-at="2026-12-27T12:28:26 IST" duration-ms="43" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- cleanAllureResults -->
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_AccountSignupTest@32227215]" started-at="2026-12-26T21:57:00 IST" name="setup" finished-at="2026-12-26T21:57:13 IST" duration-ms="12643" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_AccountSignupTest@34c76167]" started-at="2026-12-27T12:30:33 IST" name="setup" finished-at="2026-12-27T12:31:08 IST" duration-ms="34907" status="PASS">
           <params>
             <param index="0">
-              <value>
-                <![CDATA[linux]]>
-              </value>
+              <value><![CDATA[linux]]></value>
             </param>
             <param index="1">
-              <value>
-                <![CDATA[edge]]>
-              </value>
+              <value><![CDATA[edge]]></value>
+            </param>
+            <param index="2">
+              <value><![CDATA[]]></value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verify_AccountSignup()[pri:1, instance:testCases.TC001_AccountSignupTest@32227215]" started-at="2026-12-26T21:57:13 IST" name="verify_AccountSignup" finished-at="2026-12-26T21:57:27 IST" duration-ms="14808" status="PASS">
+        <test-method signature="verify_AccountSignup()[pri:1, instance:testCases.TC001_AccountSignupTest@34c76167]" started-at="2026-12-27T12:31:08 IST" name="verify_AccountSignup" finished-at="2026-12-27T12:31:24 IST" duration-ms="16276" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_AccountSignup -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC001_AccountSignupTest@32227215]" started-at="2026-12-26T21:57:27 IST" name="tearDown" finished-at="2026-12-26T21:57:28 IST" duration-ms="114" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC001_AccountSignupTest@34c76167]" started-at="2026-12-27T12:31:24 IST" name="tearDown" finished-at="2026-12-27T12:31:24 IST" duration-ms="86" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- testCases.TC001_AccountSignupTest -->
       <class name="testCases.TC003_LoginDDT">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC003_LoginDDT@79a201cf]" started-at="2026-12-26T22:00:12 IST" name="setup" finished-at="2026-12-26T22:02:08 IST" duration-ms="116053" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC003_LoginDDT@711fbcef]" started-at="2026-12-27T12:32:31 IST" name="setup" finished-at="2026-12-27T12:32:47 IST" duration-ms="15960" status="PASS">
           <params>
             <param index="0">
-              <value>
-                <![CDATA[linux]]>
-              </value>
+              <value><![CDATA[linux]]></value>
             </param>
             <param index="1">
-              <value>
-                <![CDATA[edge]]>
-              </value>
+              <value><![CDATA[edge]]></value>
+            </param>
+            <param index="2">
+              <value><![CDATA[]]></value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@79a201cf]" started-at="2026-12-26T22:02:09 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-12-26T22:02:21 IST" duration-ms="11624" status="PASS">
+        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@711fbcef]" started-at="2026-12-27T12:32:47 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-12-27T12:32:58 IST" duration-ms="10349" status="PASS">
           <params>
             <param index="0">
-              <value>
-                <![CDATA[Jimcarry20Nov@gmail.com]]>
-              </value>
+              <value><![CDATA[Jimcarry20Nov@gmail.com]]></value>
             </param>
             <param index="1">
-              <value>
-                <![CDATA[Apple123]]>
-              </value>
+              <value><![CDATA[Apple123]]></value>
             </param>
             <param index="2">
-              <value>
-                <![CDATA[Valid]]>
-              </value>
+              <value><![CDATA[Valid]]></value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_loginDDT -->
-        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@79a201cf]" started-at="2026-12-26T22:02:21 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-12-26T22:02:32 IST" duration-ms="10911" status="PASS">
+        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@711fbcef]" started-at="2026-12-27T12:32:58 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-12-27T12:33:07 IST" duration-ms="9819" status="PASS">
           <params>
             <param index="0">
-              <value>
-                <![CDATA[Johncook@gmail.com]]>
-              </value>
+              <value><![CDATA[Johncook@gmail.com]]></value>
             </param>
             <param index="1">
-              <value>
-                <![CDATA[Papaya234]]>
-              </value>
+              <value><![CDATA[Papaya234]]></value>
             </param>
             <param index="2">
-              <value>
-                <![CDATA[Invalid]]>
-              </value>
+              <value><![CDATA[Invalid]]></value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_loginDDT -->
-        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@79a201cf]" started-at="2026-12-26T22:02:32 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-12-26T22:02:42 IST" duration-ms="10407" status="FAIL">
+        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:testCases.TC003_LoginDDT@711fbcef]" started-at="2026-12-27T12:33:07 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-12-27T12:33:18 IST" duration-ms="10503" status="FAIL">
           <params>
             <param index="0">
-              <value>
-                <![CDATA[Tomcruze@gmail.com]]>
-              </value>
+              <value><![CDATA[Tomcruze@gmail.com]]></value>
             </param>
             <param index="1">
-              <value>
-                <![CDATA[Ornage234]]>
-              </value>
+              <value><![CDATA[Ornage234]]></value>
             </param>
             <param index="2">
-              <value>
-                <![CDATA[Valid]]>
-              </value>
+              <value><![CDATA[Valid]]></value>
             </param>
           </params>
           <exception class="java.lang.AssertionError">
             <message>
-              <![CDATA[expected [true] but found [false]]]>
+              <![CDATA[[Valid credentials should log in] 
+Expecting value to be true but was false]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
-at org.testng.Assert.fail(Assert.java:111)
-at org.testng.Assert.failNotEquals(Assert.java:1590)
-at org.testng.Assert.assertTrue(Assert.java:57)
-at org.testng.Assert.assertTrue(Assert.java:67)
-at testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:58)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:744)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
-at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
-at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
-at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
-at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
-at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
-at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+              <![CDATA[java.lang.AssertionError: [Valid credentials should log in] 
+Expecting value to be true but was false
+	at testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:60)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:219)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:1472)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:331)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:86)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1846)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:300)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:382)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:184)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:994)
+	at org.testng.TestRunner.run(TestRunner.java:848)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:526)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:516)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:450)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:390)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:65)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:111)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1866)
+	at org.testng.TestNG.runSuitesLocallyWithSnapshot(TestNG.java:1795)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1747)
+	at org.testng.TestNG.runSuites(TestNG.java:1660)
+	at org.testng.TestNG.run(TestNG.java:1612)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
 ]]>
             </full-stacktrace>
           </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_loginDDT -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC003_LoginDDT@79a201cf]" started-at="2026-12-26T22:02:42 IST" name="tearDown" finished-at="2026-12-26T22:02:42 IST" duration-ms="94" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC003_LoginDDT@711fbcef]" started-at="2026-12-27T12:33:18 IST" name="tearDown" finished-at="2026-12-27T12:33:18 IST" duration-ms="92" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- testCases.TC003_LoginDDT -->
       <class name="testCases.TC002_Login">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_Login@108e9837]" started-at="2026-12-26T21:57:28 IST" name="setup" finished-at="2026-12-26T21:57:50 IST" duration-ms="21956" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_Login@68aa1164]" started-at="2026-12-27T12:31:24 IST" name="setup" finished-at="2026-12-27T12:31:44 IST" duration-ms="19153" status="PASS">
           <params>
             <param index="0">
-              <value>
-                <![CDATA[linux]]>
-              </value>
+              <value><![CDATA[linux]]></value>
             </param>
             <param index="1">
-              <value>
-                <![CDATA[edge]]>
-              </value>
+              <value><![CDATA[edge]]></value>
+            </param>
+            <param index="2">
+              <value><![CDATA[]]></value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verify_login()[pri:1, instance:testCases.TC002_Login@108e9837]" started-at="2026-12-26T21:57:50 IST" name="verify_login" finished-at="2026-12-26T22:00:12 IST" duration-ms="142627" status="PASS">
+        <test-method signature="verify_login()[pri:1, instance:testCases.TC002_Login@68aa1164]" started-at="2026-12-27T12:31:44 IST" name="verify_login" finished-at="2026-12-27T12:32:31 IST" duration-ms="47398" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_login -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC002_Login@108e9837]" started-at="2026-12-26T22:00:12 IST" name="tearDown" finished-at="2026-12-26T22:00:12 IST" duration-ms="110" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC002_Login@68aa1164]" started-at="2026-12-27T12:32:31 IST" name="tearDown" finished-at="2026-12-27T12:32:31 IST" duration-ms="191" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->

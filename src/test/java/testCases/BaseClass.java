@@ -63,18 +63,28 @@ public class BaseClass
         Path allureResults = Path.of("allure-results");
         if (Files.exists(allureResults))
         {
-            FileUtils.deleteDirectory(allureResults.toFile());
+            try
+            {
+                FileUtils.deleteDirectory(allureResults.toFile());
+            }
+            catch (IOException e)
+            {
+                System.err.println("Could not clear previous Allure results; continuing: " + e.getMessage());
+            }
         }
     }
 
     @BeforeClass(alwaysRun = true)
-    @Parameters({"os", "browser"})
-    public void setup(@Optional("windows") String os, @Optional("chrome") String br) throws IOException
+    @Parameters({"os", "browser", "execution_env"})
+    public void setup(@Optional("windows") String os, @Optional("chrome") String br,
+            @Optional("") String suiteExecutionEnv) throws IOException
     {
         p = loadConfig();
 
-        String env = System.getProperty("execution_env",
-                System.getenv().getOrDefault("EXECUTION_ENV", p.getProperty("execution_env", "local"))).trim();
+        String defaultEnv = suiteExecutionEnv == null || suiteExecutionEnv.isBlank()
+                ? System.getenv().getOrDefault("EXECUTION_ENV", p.getProperty("execution_env", "local"))
+                : suiteExecutionEnv;
+        String env = System.getProperty("execution_env", defaultEnv).trim();
         boolean headless = isHeadless();
 
         if (env.equalsIgnoreCase("remote"))

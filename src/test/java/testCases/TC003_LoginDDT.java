@@ -1,9 +1,11 @@
 package testCases;
 
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.fail;
+
 import java.io.IOException;
 
 import org.apache.logging.log4j.Logger;
-import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import pageObject.HomePage;
@@ -50,12 +52,12 @@ public class TC003_LoginDDT extends BaseClass
 	    		   //logout
 	    	       objlp.clickLogout();
 	    		   
-	    		   Assert.assertTrue(true);
+	    		   assertThat(lklogoutPresent).as("Valid credentials should log in").isTrue();
 	    		   logger.info("Login Successfull with Valid Data");
 	    	   }
 	    	   else
 	    	   { 
-	    	       Assert.assertTrue(false);
+	    	       assertThat(lklogoutPresent).as("Valid credentials should log in").isTrue();
 	    	       logger.info("Login unSuccessfull with Valid Data");
 	    	   }
 	       }
@@ -67,19 +69,19 @@ public class TC003_LoginDDT extends BaseClass
 	    		   //logout
 	    	       objlp.clickLogout();
 	    		   
-	    		   Assert.assertTrue(false);
+	    		   assertThat(lklogoutPresent).as("Invalid credentials should not log in").isFalse();
 	    		   logger.info("Login Successfull but data is Invalid");
 	    	   }
 	    	   else
 	    	   { 
-	    	       Assert.assertTrue(true);
+	    	       assertThat(lklogoutPresent).as("Invalid credentials should not log in").isFalse();
 	    	       logger.info("Login unSuccessfull as data is Invalid");
 	    	   }
 	       }
 	      }
          catch(Exception e)
           {
-	        Assert.fail();
+	        	fail("Data-driven login test failed", e);
           }
 	      
 	    logger.info("Execution of TC003_LoginDDT test case is completed");

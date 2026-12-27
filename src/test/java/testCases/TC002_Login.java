@@ -1,11 +1,13 @@
 package testCases;
 
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.fail;
+
 import java.io.FileReader;
 import java.io.IOException;
 import java.util.Properties;
 
 import org.apache.logging.log4j.Logger;
-import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import pageObject.HomePage;
@@ -43,12 +45,12 @@ public class TC002_Login  extends BaseClass
 		    objlp.clickLogin();
 		    boolean lo = objlp.logoutdisplayed();
         
-	        Assert.assertTrue(lo, "Login failed");
+	        assertThat(lo).as("Login failed").isTrue();
 		    logger.info("Login Successfull");
 	      }
 	    catch(Exception e)
 	     {
-		   Assert.fail();
+		   fail("Login test failed", e);
 	      }
        }
 }

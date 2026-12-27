@@ -14,9 +14,10 @@
         <maven.compiler.release>25</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <selenium.version>4.52.0</selenium.version>
-        <testng.version>7.12.0</testng.version>
-        <allure.version>3.1.1</allure.version>
+        <selenium.version>4.55.0</selenium.version>
+        <testng.version>7.13.0</testng.version>
+        <assertj.version>3.27.7</assertj.version>
+        <allure.version>3.2.0</allure.version>
         <aspectj.version>1.9.27</aspectj.version>
         <log4j2.version>2.26.1</log4j2.version>
         <slf4j.version>2.0.20</slf4j.version>
@@ -73,6 +74,14 @@
             <groupId>org.testng</groupId>
             <artifactId>testng</artifactId>
             <version>${testng.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- AssertJ (TestNG's Assert class is deprecated) -->
+        <dependency>
+            <groupId>org.assertj</groupId>
+            <artifactId>assertj-core</artifactId>
+            <version>${assertj.version}</version>
             <scope>test</scope>
         </dependency>
 

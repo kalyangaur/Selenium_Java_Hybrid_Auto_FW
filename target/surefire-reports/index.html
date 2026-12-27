@@ -7,7 +7,7 @@
 
     <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
     <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
-    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="jquery.min.js"></script>
     <script type="text/javascript" src="testng-reports.js"></script>
     <script type="text/javascript" src="https://www.google.com/jsapi"></script>
     <script type='text/javascript'>
@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite, 3 failed tests</span>
+      <span class="top-banner-font-1">1 suite, 2 failed tests</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -92,7 +92,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">10 methods, 3 failed,   7 passed</span>
+                    <span class="method-stats">10 methods, 2 failed,   8 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title failed">Failed methods</span>
@@ -101,11 +101,6 @@
                       <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
                     </span>
                     <div class="method-list-content failed suite-Suite">
-                      <span>
-                        <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="testCases.TC002_Login" class="method navigator-link" hash-for-method="verify_login">verify_login</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
                       <span>
                         <img src="failed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suite" title="testCases.TC003_LoginDDT" class="method navigator-link" hash-for-method="verify_loginDDT(Tomcruze@gmail.com, Ornage234, Valid)">verify_loginDDT(Tomcruze@gmail.com, Ornage234, Valid)</a> <!-- method navigator-link -->
@@ -133,6 +128,11 @@
                       <span>
                         <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suite" title="testCases.TC001_AccountSignupTest" class="method navigator-link" hash-for-method="verify_AccountSignup">verify_AccountSignup</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testCases.TC002_Login" class="method navigator-link" hash-for-method="verify_login">verify_login</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -184,10 +184,11 @@
                   </a> <!-- verify_loginDDT(Tomcruze@gmail.com, Ornage234, Valid) -->
                   <span class="method-name">verify_loginDDT</span>
                   <span class="parameters">(Tomcruze@gmail.com,Ornage234,Valid)</span>
-                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
-	at testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:58)
+                  <div class="stack-trace">java.lang.AssertionError: [Valid credentials should log in] 
+Expecting value to be true but was false
+	at testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:60)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-... Removed 33 stack frames
+... Removed 30 stack frames
 </div> <!-- stack-trace -->
                 </div> <!-- method-content -->
               </div> <!-- method -->
@@ -197,18 +198,41 @@
                   </a> <!-- verify_loginDDT(Tomcruze@gmail.com, Ornage234, Valid) -->
                   <span class="method-name">verify_loginDDT</span>
                   <span class="parameters">(Tomcruze@gmail.com,Ornage234,Valid)</span>
-                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
-	at testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:58)
+                  <div class="stack-trace">java.lang.AssertionError: [Valid credentials should log in] 
+Expecting value to be true but was false
+	at testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:60)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-... Removed 33 stack frames
+... Removed 30 stack frames
 </div> <!-- stack-trace -->
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
           </div> <!-- suite-Suite-class-failed -->
-          <div class="suite-Suite-class-failed">
+          <div class="suite-Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
-              <img src="failed.png"/>
+              <img src="passed.png"/>
+              <span class="class-name">testCases.TC001_AccountSignupTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verify_AccountSignup">
+                  </a> <!-- verify_AccountSignup -->
+                  <span class="method-name">verify_AccountSignup</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verify_AccountSignup">
+                  </a> <!-- verify_AccountSignup -->
+                  <span class="method-name">verify_AccountSignup</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
               <span class="class-name">testCases.TC002_Login</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
@@ -217,15 +241,17 @@
                   <a name="verify_login">
                   </a> <!-- verify_login -->
                   <span class="method-name">verify_login</span>
-                  <div class="stack-trace">java.lang.AssertionError: null
-	at testCases.TC002_Login.verify_login(TC002_Login.java:53)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-... Removed 31 stack frames
-</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verify_login">
+                  </a> <!-- verify_login -->
+                  <span class="method-name">verify_login</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-failed -->
+          </div> <!-- suite-Suite-class-passed -->
           <div class="suite-Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -266,43 +292,6 @@
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
           </div> <!-- suite-Suite-class-passed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">testCases.TC001_AccountSignupTest</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="verify_AccountSignup">
-                  </a> <!-- verify_AccountSignup -->
-                  <span class="method-name">verify_AccountSignup</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="verify_AccountSignup">
-                  </a> <!-- verify_AccountSignup -->
-                  <span class="method-name">verify_AccountSignup</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">testCases.TC002_Login</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="verify_login">
-                  </a> <!-- verify_login -->
-                  <span class="method-name">verify_login</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
         </div> <!-- panel Suite -->
         <div panel-name="test-xml-Suite" class="panel">
           <div class="main-panel-header rounded-window-top">
@@ -311,8 +300,7 @@
           <div class="main-panel-content rounded-window-bottom">
             <pre>
 &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
-&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
-&lt;suite name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+&lt;suite xmlns:xsi=&quot;http://www.w3.org/2001/XMLSchema-instance&quot; xsi:noNamespaceSchemaLocation=&quot;https://testng.org/testng-1.1.xsd&quot; name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
   &lt;listeners&gt;
     &lt;listener class-name=&quot;utilities.ReportingListener&quot;/&gt;
   &lt;/listeners&gt;
@@ -432,48 +420,48 @@ data.addRows(10);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'verify_login')
 data.setCell(0, 2, 'testCases.TC002_Login')
-data.setCell(0, 3, 142627);
+data.setCell(0, 3, 47398);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'verify_AccountSignup')
-data.setCell(1, 2, 'testCases.TC001_AccountSignupTest')
-data.setCell(1, 3, 14808);
+data.setCell(1, 1, 'verify_login')
+data.setCell(1, 2, 'testCases.TC002_Login')
+data.setCell(1, 3, 20533);
 data.setCell(2, 0, 2)
 data.setCell(2, 1, 'verify_loginDDT')
 data.setCell(2, 2, 'testCases.TC003_LoginDDT')
-data.setCell(2, 3, 14282);
+data.setCell(2, 3, 19777);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'verify_login')
-data.setCell(3, 2, 'testCases.TC002_Login')
-data.setCell(3, 3, 11633);
+data.setCell(3, 1, 'verify_AccountSignup')
+data.setCell(3, 2, 'testCases.TC001_AccountSignupTest')
+data.setCell(3, 3, 16276);
 data.setCell(4, 0, 4)
 data.setCell(4, 1, 'verify_loginDDT')
 data.setCell(4, 2, 'testCases.TC003_LoginDDT')
-data.setCell(4, 3, 11624);
+data.setCell(4, 3, 11962);
 data.setCell(5, 0, 5)
 data.setCell(5, 1, 'verify_AccountSignup')
 data.setCell(5, 2, 'testCases.TC001_AccountSignupTest')
-data.setCell(5, 3, 11043);
+data.setCell(5, 3, 11257);
 data.setCell(6, 0, 6)
 data.setCell(6, 1, 'verify_loginDDT')
 data.setCell(6, 2, 'testCases.TC003_LoginDDT')
-data.setCell(6, 3, 10911);
+data.setCell(6, 3, 10503);
 data.setCell(7, 0, 7)
 data.setCell(7, 1, 'verify_loginDDT')
 data.setCell(7, 2, 'testCases.TC003_LoginDDT')
-data.setCell(7, 3, 10556);
+data.setCell(7, 3, 10349);
 data.setCell(8, 0, 8)
 data.setCell(8, 1, 'verify_loginDDT')
 data.setCell(8, 2, 'testCases.TC003_LoginDDT')
-data.setCell(8, 3, 10407);
+data.setCell(8, 3, 9819);
 data.setCell(9, 0, 9)
 data.setCell(9, 1, 'verify_loginDDT')
 data.setCell(9, 2, 'testCases.TC003_LoginDDT')
-data.setCell(9, 3, 9740);
+data.setCell(9, 3, 8816);
 window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 4 minutes</span>
+              <span class="suite-total-time">Total running time: 2 minutes</span>
               <div id="times-div-Suite">
               </div> <!-- times-div-Suite -->
             </div> <!-- times-div -->
@@ -492,7 +480,7 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="ignored-class-div">
-              <span class="ignored-class-name">testCases.TC003_LoginDDT</span>
+              <span class="ignored-class-name">testCases.TC002_Login</span>
               <div class="ignored-methods-div">
                 <span class="ignored-method-name">cleanAllureResults</span>
                 <br/>
@@ -501,7 +489,7 @@ return data;
               </div> <!-- ignored-methods-div -->
             </div> <!-- ignored-class-div -->
             <div class="ignored-class-div">
-              <span class="ignored-class-name">testCases.TC002_Login</span>
+              <span class="ignored-class-name">testCases.TC003_LoginDDT</span>
               <div class="ignored-methods-div">
                 <span class="ignored-method-name">cleanAllureResults</span>
                 <br/>
@@ -523,114 +511,113 @@ return data;
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-suite before -->
               <div class="configuration-class before">
-                <span class="method-name">setup(linux, chrome)</span>
-                <span class="method-start">185 ms</span>
+                <span class="method-name">setup(linux, chrome, )</span>
+                <span class="method-start">75 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">verify_AccountSignup</span>
-                <span class="method-start">51622 ms</span>
+                <span class="method-start">16331 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">62858 ms</span>
+                <span class="method-start">27841 ms</span>
               </div> <!-- configuration-class after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">testCases.TC002_Login</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
-                <span class="method-name">setup(linux, chrome)</span>
-                <span class="method-start">62970 ms</span>
+                <span class="method-name">setup(linux, chrome, )</span>
+                <span class="method-start">28001 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
-                <img src="failed.png">
-                </img>
                 <span class="method-name">verify_login</span>
-                <span class="method-start">83046 ms</span>
+                <span class="method-start">46255 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">94920 ms</span>
+                <span class="method-start">66799 ms</span>
               </div> <!-- configuration-class after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">testCases.TC003_LoginDDT</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
-                <span class="method-name">setup(linux, chrome)</span>
-                <span class="method-start">95067 ms</span>
+                <span class="method-name">setup(linux, chrome, )</span>
+                <span class="method-start">66888 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">verify_loginDDT(Jimcarry20Nov@gmail.com, Apple123, Valid)</span>
-                <span class="method-start">146622 ms</span>
+                <span class="method-start">86178 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verify_loginDDT(Johncook@gmail.com, Papaya234, Invalid)</span>
-                <span class="method-start">160918 ms</span>
+                <span class="method-start">105983 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <img src="failed.png">
                 </img>
                 <span class="method-name">verify_loginDDT(Tomcruze@gmail.com, Ornage234, Valid)</span>
-                <span class="method-start">171528 ms</span>
+                <span class="method-start">117954 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">181342 ms</span>
+                <span class="method-start">126934 ms</span>
               </div> <!-- configuration-class after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">testCases.TC001_AccountSignupTest</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
-                <span class="method-name">setup(linux, edge)</span>
-                <span class="method-start">181467 ms</span>
+                <span class="method-name">setup(linux, edge, )</span>
+                <span class="method-start">127092 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">verify_AccountSignup</span>
-                <span class="method-start">194111 ms</span>
+                <span class="method-start">161999 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">208926 ms</span>
+                <span class="method-start">178282 ms</span>
               </div> <!-- configuration-class after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">testCases.TC002_Login</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
-                <span class="method-name">setup(linux, edge)</span>
-                <span class="method-start">209041 ms</span>
+                <span class="method-name">setup(linux, edge, )</span>
+                <span class="method-start">178369 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">verify_login</span>
-                <span class="method-start">230998 ms</span>
+                <span class="method-start">197523 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">373634 ms</span>
+                <span class="method-start">244933 ms</span>
               </div> <!-- configuration-class after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">testCases.TC003_LoginDDT</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
-                <span class="method-name">setup(linux, edge)</span>
-                <span class="method-start">373745 ms</span>
+                <span class="method-name">setup(linux, edge, )</span>
+                <span class="method-start">245126 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">verify_loginDDT(Jimcarry20Nov@gmail.com, Apple123, Valid)</span>
-                <span class="method-start">490411 ms</span>
+                <span class="method-start">261236 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verify_loginDDT(Johncook@gmail.com, Papaya234, Invalid)</span>
-                <span class="method-start">502051 ms</span>
+                <span class="method-start">271594 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <img src="failed.png">
                 </img>
                 <span class="method-name">verify_loginDDT(Tomcruze@gmail.com, Ornage234, Valid)</span>
-                <span class="method-start">512972 ms</span>
+                <span class="method-start">281422 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">523486 ms</span>
+                <span class="method-start">292013 ms</span>
               </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
       </div> <!-- main-panel-root -->

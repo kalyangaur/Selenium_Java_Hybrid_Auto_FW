@@ -1,7 +1,9 @@
 package testCases;
 
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.fail;
+
 import org.apache.logging.log4j.Logger;
-import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import io.qameta.allure.Allure;
@@ -18,7 +20,7 @@ public class TC001_AccountSignupTest extends BaseClass
 {   
 	Logger logger = Log.getLogger();
 
-	@Test (priority = 1, groups = {"Sanity","Master"})
+	@Test (priority = 1, groups = {"Sanity","Master"})  //TestNG Annotation
 	@Story("Verify Customer Login")   //Allure Report Annotation
 	@Severity(SeverityLevel.CRITICAL) //Allure Report Annotation
 	@Description("Verify that customer can login successfully") //Allure Report Annotation
@@ -56,7 +58,7 @@ public class TC001_AccountSignupTest extends BaseClass
 			//Confirm Account Creation
 			String conmsg = objasd.getConfirmationmsg();
 
-			Assert.assertEquals(conmsg,"ACCOUNT CREATED!");
+			assertThat(conmsg).isEqualTo("ACCOUNT CREATED!");
 			logger.info("Signup completed successfully");
 			Allure.step("Signup completed successfully");	
 
@@ -64,7 +66,7 @@ public class TC001_AccountSignupTest extends BaseClass
 		catch (Exception e)
 		{
 			logger.error("Test failed", e);
-			Assert.fail("Account signup failed", e);
+			fail("Account signup failed", e);
 
 
 		}

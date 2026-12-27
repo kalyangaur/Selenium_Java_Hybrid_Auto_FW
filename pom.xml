@@ -22,7 +22,8 @@
         <log4j2.version>2.26.1</log4j2.version>
         <slf4j.version>2.0.20</slf4j.version>
         <testng.suiteXmlFile>SeleniumGrid_Docker.xml</testng.suiteXmlFile>
-
+        <!-- <testng.suiteXmlFile>Grouping.xml</testng.suiteXmlFile> -->
+        
     </properties>
 
     <!-- Dependencies -->

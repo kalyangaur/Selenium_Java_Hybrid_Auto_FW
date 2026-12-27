@@ -2,7 +2,7 @@ name: selenium-automation
 
 services:
   selenium-hub:
-    image: selenium/hub:${SELENIUM_VERSION:-4.52.0}
+    image: selenium/hub:${SELENIUM_VERSION:-4.55.0}
     container_name: selenium-hub
     ports:
       - "4442:4442" # Event Bus publish
@@ -19,7 +19,7 @@ services:
     restart: unless-stopped
 
   chrome:
-    image: selenium/node-chrome:${SELENIUM_VERSION:-4.52.0}
+    image: selenium/node-chrome:${SELENIUM_VERSION:-4.55.0}
     container_name: selenium-chrome
     shm_size: 2gb
     depends_on:
@@ -42,7 +42,7 @@ services:
     restart: unless-stopped
 
   firefox:
-    image: selenium/node-firefox:${SELENIUM_VERSION:-4.52.0}
+    image: selenium/node-firefox:${SELENIUM_VERSION:-4.55.0}
     container_name: selenium-firefox
     shm_size: 2gb
     depends_on:
@@ -65,7 +65,7 @@ services:
     restart: unless-stopped
 
   edge:
-    image: selenium/node-edge:${SELENIUM_VERSION:-4.52.0}
+    image: selenium/node-edge:${SELENIUM_VERSION:-4.55.0}
     container_name: selenium-edge
     shm_size: 2gb
     depends_on:

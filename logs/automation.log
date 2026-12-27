@@ -915,3 +915,16 @@ Session ID: 8c3a7f48aaf66cca0289ed51de28e77e
 2026-12-27 12:33:07 [main] INFO  Log - Execution of TC003_LoginDDT test case is completed
 2026-12-27 12:33:07 [main] INFO  Log - Test execution TC003_LoginDDT started
 2026-12-27 12:33:10 [main] INFO  Log - Login process started
+2026-12-27 12:55:45 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-27 12:55:45 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-27 12:55:45 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-27 12:55:45 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-27 12:55:45 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-27 12:55:45 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-27 12:55:45 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-27 12:55:45 [main] WARN  AllureLifecycle - Could not update test metadata: no test or fixture running
+2026-12-27 12:56:07 [main] INFO  Log - Test execution started
+2026-12-27 12:56:09 [main] INFO  Log - Signup Login process started
+2026-12-27 12:56:12 [main] INFO  Log - Signup filling details started
+2026-12-27 12:56:16 [main] INFO  Log - Verify SignUp is successfull
+2026-12-27 12:56:16 [main] INFO  Log - Signup completed successfully
